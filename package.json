@@ -1,64 +1,64 @@
 {
-  "name": "@archiveheritagegroup/atom-client",
-  "version": "1.0.0",
-  "description": "TypeScript/JavaScript SDK for AtoM (Access to Memory) API",
-  "author": "The Archive and Heritage Group <info@theahg.co.za>",
-  "license": "GPL-3.0",
-  "homepage": "https://github.com/ArchiveHeritageGroup/atom-client-js#readme",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/ArchiveHeritageGroup/atom-client-js.git"
-  },
-  "bugs": {
-    "url": "https://github.com/ArchiveHeritageGroup/atom-client-js/issues"
-  },
-  "keywords": [
-    "atom",
-    "archives",
-    "api",
-    "sdk",
-    "glam",
-    "museum",
-    "library",
-    "typescript"
-  ],
-  "main": "dist/index.js",
-  "module": "dist/index.mjs",
-  "types": "dist/index.d.ts",
-  "exports": {
-    ".": {
-      "import": "./dist/index.mjs",
-      "require": "./dist/index.js",
-      "types": "./dist/index.d.ts"
+    "name": "@archiveheritagegroup/atom-client",
+    "version": "1.0.0",
+    "description": "TypeScript/JavaScript SDK for AtoM (Access to Memory) API",
+    "author": "The Archive and Heritage Group <info@theahg.co.za>",
+    "license": "GPL-3.0",
+    "homepage": "https://github.com/ArchiveHeritageGroup/atom-client-js#readme",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ArchiveHeritageGroup/atom-client-js.git"
+    },
+    "bugs": {
+        "url": "https://github.com/ArchiveHeritageGroup/atom-client-js/issues"
+    },
+    "keywords": [
+        "atom",
+        "archives",
+        "api",
+        "sdk",
+        "glam",
+        "museum",
+        "library",
+        "typescript"
+    ],
+    "main": "dist/index.js",
+    "module": "dist/index.mjs",
+    "types": "dist/index.d.ts",
+    "exports": {
+        ".": {
+            "import": "./dist/index.mjs",
+            "require": "./dist/index.js",
+            "types": "./dist/index.d.ts"
+        }
+    },
+    "files": [
+        "dist",
+        "README.md",
+        "LICENSE"
+    ],
+    "scripts": {
+        "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+        "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+        "lint": "eslint src --ext .ts",
+        "lint:fix": "eslint src --ext .ts --fix",
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "test:coverage": "vitest run --coverage",
+        "typecheck": "tsc --noEmit",
+        "prepublishOnly": "npm run build"
+    },
+    "dependencies": [],
+    "devDependencies": {
+        "@types/node": "^20.10.0",
+        "@typescript-eslint/eslint-plugin": "^6.13.0",
+        "@typescript-eslint/parser": "^6.13.0",
+        "eslint": "^8.54.0",
+        "tsup": "^8.0.0",
+        "typescript": "^5.3.0",
+        "vitest": "^1.0.0"
+    },
+    "engines": {
+        "node": ">=18.0.0"
     }
-  },
-  "files": [
-    "dist",
-    "README.md",
-    "LICENSE"
-  ],
-  "scripts": {
-    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
-    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
-    "lint": "eslint src --ext .ts",
-    "lint:fix": "eslint src --ext .ts --fix",
-    "test": "vitest run",
-    "test:watch": "vitest",
-    "test:coverage": "vitest run --coverage",
-    "typecheck": "tsc --noEmit",
-    "prepublishOnly": "npm run build"
-  },
-  "dependencies": {},
-  "devDependencies": {
-    "@types/node": "^20.10.0",
-    "@typescript-eslint/eslint-plugin": "^6.13.0",
-    "@typescript-eslint/parser": "^6.13.0",
-    "eslint": "^8.54.0",
-    "tsup": "^8.0.0",
-    "typescript": "^5.3.0",
-    "vitest": "^1.0.0"
-  },
-  "engines": {
-    "node": ">=18.0.0"
-  }
 }

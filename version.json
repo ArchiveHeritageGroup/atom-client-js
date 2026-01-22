@@ -2,5 +2,6 @@
     "version": "1.0.0",
     "name": "atom-client-js",
     "description": "TypeScript SDK for AtoM API",
-    "updated": "2026-01-22"
+    "updated": "2026-01-22",
+    "release_date": "2026-01-22"
 }
